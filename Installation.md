@@ -1,7 +1,7 @@
 Before use the plugin, you have to install it !
 First, go to the Spigot page and download the [latest version](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-mysql-1-13-2-1-15-x-free.55883/).
 **You must also install the [WolfyUtilities](https://www.spigotmc.org/resources/wolfyutilities-core-plugin-api-1-13-2-1-15-x.64124/) API!**
-> NOTE : CustomCrafting only work  in `1.14 +` !
+> NOTE : CustomCrafting only work  in `1.13 +` !
 
 1. Put both plugins in your `/plugins/` directory.
 2. Restart your server.
@@ -27,4 +27,4 @@ The plugin will not work.
 ***
 
 If the command don't exist (`Unknow command. Type /help for help.`) : 
-You're not in 1.14 +, or you installed the plugins wrong.
+You're not in 1.13 +, or you installed the plugins wrong.
