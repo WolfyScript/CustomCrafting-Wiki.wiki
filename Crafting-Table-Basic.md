@@ -1,4 +1,4 @@
-To create a crafting table recipe, no problem! 
+To create a crafting table recipe is easy!
 If CustomCrafting is installed and working, just follow the instructions below:
 
 1. Open the plugin's GUI by typing : 
