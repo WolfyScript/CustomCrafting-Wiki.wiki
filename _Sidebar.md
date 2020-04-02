@@ -16,6 +16,4 @@
 
 ***
 
-[![Discord](https://www.spigotmc.org/attachments/discord-png.469874/)](https://discord.gg/qGhDTSr)
-[![Patreon](https://www.spigotmc.org/attachments/patreon2-png.469878/)](https://www.patreon.com/wolfyscript)
-[![Instagram](https://www.spigotmc.org/attachments/instagram-png.469873/)](https://www.instagram.com/_gunnar.h_/)
+[![Discord](https://www.spigotmc.org/attachments/discord-png.469874/)](https://discord.gg/qGhDTSr) [![Patreon](https://www.spigotmc.org/attachments/patreon2-png.469878/)](https://www.patreon.com/wolfyscript) [![Instagram](https://www.spigotmc.org/attachments/instagram-png.469873/)](https://www.instagram.com/_gunnar.h_/)
