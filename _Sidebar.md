@@ -1,5 +1,7 @@
 ![Image](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)
 
+***
+
 ## Main
 
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
@@ -16,4 +18,6 @@
 
 ***
 
-[![Discord](https://www.spigotmc.org/attachments/discord-png.469874/)](https://discord.gg/qGhDTSr) [![Patreon](https://www.spigotmc.org/attachments/patreon2-png.469878/)](https://www.patreon.com/wolfyscript) [![Instagram](https://www.spigotmc.org/attachments/instagram-png.469873/)](https://www.instagram.com/_gunnar.h_/)
+[![Discord](https://www.spigotmc.org/attachments/discord-png.469874/)](https://discord.gg/qGhDTSr) 
+[![Patreon](https://cholesterolcode.com/wp-content/uploads/2017/07/patreon_logo.png)](https://www.patreon.com/wolfyscript) 
+[![Instagram](https://www.spigotmc.org/attachments/instagram-png.469873/)](https://www.instagram.com/_gunnar.h_/)
