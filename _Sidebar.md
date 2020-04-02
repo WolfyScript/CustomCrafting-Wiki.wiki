@@ -1,0 +1,1 @@
+![Image](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)
