@@ -1,6 +1,7 @@
-To create a crafting table recipe, no problem ! If CustomCrafting is well installed, just follow the instructions below :
+To create a crafting table recipe, no problem! 
+If CustomCrafting is installed and working, just follow the instructions below:
 
-1. Open the plugin's GUI by taping : 
+1. Open the plugin's GUI by typing : 
 
 ```
 /cc studio
@@ -24,7 +25,7 @@ And This slot for the result :
 
 ![Result Slot](https://media.discordapp.net/attachments/491994251341856779/695326027068735528/unknown.png)
 
-For the example, I've put these items : 
+For example, I've put these items : 
 
 ![Recipe Example](https://media.discordapp.net/attachments/491994251341856779/695326532909924455/unknown.png)
 
@@ -32,12 +33,12 @@ For the example, I've put these items :
 
 ![Easter-Egg ;-)](https://cdn.discordapp.com/attachments/491994251341856779/695326879242125392/unknown.png)
 
-6. Type in the chat the **foler** and the **recipe name**. For my emerald sword, I will taping : 
+6. Type in the chat the **folder** and the **recipe name**. For my emerald sword, I will type in: 
 
 ```
 sword emerald_sword
 ```
 
-7. Finish ! You recipe has been saved ! You can test it : 
+7. Done! Your recipe has been saved! You can test it : 
 
 ![My Craft Work Perfectly !](https://cdn.discordapp.com/attachments/491994251341856779/695327902941577216/unknown.png)
