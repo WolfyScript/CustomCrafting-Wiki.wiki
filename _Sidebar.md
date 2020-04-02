@@ -6,6 +6,8 @@
 
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
+[Permissions](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
+
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
 [Crafting Table - Basic](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table-Basic)
