@@ -1,4 +1,4 @@
-Here you will see how create a 5x5 crafting table, for exemple.
+Here you will see how create a 4x4 crafting table, for exemple.
 
 ## Item Configuration
 
