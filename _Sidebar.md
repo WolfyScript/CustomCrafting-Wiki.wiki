@@ -1,24 +1,18 @@
 ![Image](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)
 
-***
-
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
-***
 
 ## First : 
 
-***
 
 [Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
-***
 
 ## Custom Recipe : 
 
-***
 
 [Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table)
 
@@ -28,18 +22,15 @@
 
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
 
-***
 
 ## Important : 
 
-***
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
 
 [Toggle Vanilla Craft](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Toggle-Vanilla-Craft)
 
-***
 
 ## Contact
 
