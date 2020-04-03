@@ -8,11 +8,17 @@
 
 ## First : 
 
+***
+
 [Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
+***
+
 ## Custom Recipe : 
+
+***
 
 [Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table)
 
@@ -25,6 +31,8 @@
 ***
 
 ## Important : 
+
+***
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
