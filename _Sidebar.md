@@ -27,6 +27,7 @@
 
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
+
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
 
 [Toggle Vanilla Craft](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Toggle-Vanilla-Craft)
