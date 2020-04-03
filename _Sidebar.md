@@ -24,8 +24,8 @@
 
 ## Contact
 
-* [![Discord](https://cdn.discordapp.com/attachments/491994251341856779/695374841741705276/discord.png) Discord](https://discord.gg/qGhDTSr) 
+[![Discord](https://cdn.discordapp.com/attachments/491994251341856779/695374841741705276/discord.png) Discord](https://discord.gg/qGhDTSr) 
 
-* [![Patreon](https://cdn.discordapp.com/attachments/491994251341856779/695374841968328714/patreon.png) Patreon](https://www.patreon.com/wolfyscript) 
+[![Patreon](https://cdn.discordapp.com/attachments/491994251341856779/695374841968328714/patreon.png) Patreon](https://www.patreon.com/wolfyscript) 
 
-* [![Instagram](https://cdn.discordapp.com/attachments/491994251341856779/695374841506955334/instagram-sketched.png) Instagram](https://www.instagram.com/wolfyscript/)
+[![Instagram](https://cdn.discordapp.com/attachments/491994251341856779/695374841506955334/instagram-sketched.png) Instagram](https://www.instagram.com/wolfyscript/)
