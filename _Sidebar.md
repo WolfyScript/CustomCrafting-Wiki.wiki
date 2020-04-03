@@ -14,6 +14,8 @@
 
 [Crafting Table - Advanced](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table-Advanced)
 
+[Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
+
 ***
 
 ## Other
