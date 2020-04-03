@@ -2,25 +2,34 @@
 
 ***
 
-## Main
-
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
-[Permissions](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
+***
+
+## First : 
+
+[Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
-[Crafting Table - Basic](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table-Basic)
+## Custom Recipe : 
 
-[Crafting Table - Advanced](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table-Advanced)
+[Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table)
+
+[Furnace](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+
+[Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
 
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
 
 ***
 
-## Other
+## Important : 
 
+[Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
+
+[Toggle Vanilla Craft](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Toggle-Vanilla-Craft)
 
 ***
 
