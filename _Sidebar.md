@@ -18,11 +18,11 @@
 
 [Furnace](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
 
-[Blasting](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+[Blasting](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Blasting)
 
-[Smoking](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+[Smoking](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Smoking)
 
-[Campfire](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+[Campfire](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Campfire)
 
 [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
 
