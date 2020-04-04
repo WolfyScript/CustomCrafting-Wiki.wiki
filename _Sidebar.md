@@ -18,6 +18,12 @@
 
 [Furnace](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
 
+[Blasting](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+
+[Smoking](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+
+[Campfire](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
+
 [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
 
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
