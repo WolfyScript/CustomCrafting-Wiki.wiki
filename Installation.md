@@ -5,7 +5,7 @@
 
 **Following dependencies are required:**
 
-**- WolfyUtilities**: this is the core API on which CustomCrafting is built on without it won't work. [Download here](https://www.spigotmc.org/resources/64124/)
+**- WolfyUtilities**: this is the core API on which CustomCrafting is built on and wouldn't work without it. [Download here](https://www.spigotmc.org/resources/64124/)
 
 
 ***
