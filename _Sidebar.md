@@ -34,7 +34,7 @@
 
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
 
-[Toggle Vanilla Craft](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Toggle-Vanilla-Craft)
+[Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Toggle-Recipes)
 
 
 ## Contact
