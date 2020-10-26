@@ -3,16 +3,14 @@
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
 
-## First : 
-
-
-[Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
+## Setup: 
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
+[Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
+
 
 ## Custom Recipe : 
-
 
 [Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table)
 
