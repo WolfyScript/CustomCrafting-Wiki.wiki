@@ -3,15 +3,15 @@
 2. the Minecraft version is 1.14+
 3. all the dependencies are installed
 
-**Following dependencies is required:**
+**Following dependencies are required:**
 
-**- WolfyUtilities**: this is the core API on which CustomCrafting is build on with out it won't work. [Download here](https://www.spigotmc.org/resources/64124/)
+**- WolfyUtilities**: this is the core API on which CustomCrafting is built on without it won't work. [Download here](https://www.spigotmc.org/resources/64124/)
 
 
 ***
 
 
-After thats done you can download and install CustomCrafting.
+After that's done you can download and install CustomCrafting.
 CustomCrafting can be downloaded via it's SpigotMC homepage [here](https://www.spigotmc.org/resources/55883/).
 
 1. Put both CC and WU in your `/plugins/` directory.
