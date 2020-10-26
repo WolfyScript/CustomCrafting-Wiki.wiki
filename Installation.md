@@ -1,30 +1,23 @@
-Before using the plugin, you have to install it of course!
-First, go to the Spigot page and download the [latest version](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-mysql-1-13-2-1-15-x-free.55883/).
-**You must also install the [WolfyUtilities](https://www.spigotmc.org/resources/wolfyutilities-core-plugin-api-1-13-2-1-15-x.64124/) API!**
-> NOTE: CustomCrafting only works in `1.13 +`!
+### Before downloading CustomCrafting we need to check that
+1. the server is running at least Spigot or Paper
+2. the Minecraft version is 1.14+
+3. all the dependencies are installed
 
-1. Put both plugins in your `/plugins/` directory.
+**Following dependencies is required:**
+
+**- WolfyUtilities**: this is the core API on which CustomCrafting is build on with out it won't work. [Download here](https://www.spigotmc.org/resources/64124/)
+
+
+***
+
+
+After thats done you can download and install CustomCrafting.
+CustomCrafting can be downloaded via it's SpigotMC homepage [here](https://www.spigotmc.org/resources/55883/).
+
+1. Put both CC and WU in your `/plugins/` directory.
 2. Restart your server.
-3. Finally, type the `/cc info` command to find out if the plugin is installed.
+3. Finally, type the `/cc` command to find out if the plugin is installed.
 
-### If You have a message : 
+If it opens a GUI interface this setup was successful and you can proceed.
 
-If you have this message : 
-
-![The Plugin's info message](https://media.discordapp.net/attachments/491994251341856779/695318420434059325/unknown.png)
-
-It is that the plugin is well installed! You can go on to the other tutorials!
-
-***
-
-If you have this message : 
-
-![The Error !](https://media.discordapp.net/attachments/491994251341856779/695318968013029407/unknown.png)
-
-See your Logs (`/logs/latest.log`), and go to the Error section.
-The plugin will not work.
-
-***
-
-If the command doesn't exist (`Unknow command. Type /help for help.`) : 
-You're not in 1.13 +, or you installed the plugins wrong.
+If you got an error message or nothing happens make sure you followed the steps on the top and install all required dependencies!
