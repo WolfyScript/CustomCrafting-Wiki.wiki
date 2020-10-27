@@ -10,7 +10,7 @@ This even includes vanilla crafting, furnace, blast furnace and smoker recipes!
 > ![](https://cdn.discordapp.com/attachments/491994251341856779/695586914291417118/unknown.png)
 
 3. Chose your recipe namespace
-> This GUI window lists all the namspaces including `minecraft`, which contains the vanilla recipes.
+> This GUI window lists all the namespaces including `minecraft`, which contains the vanilla recipes.
 > 
 > Select the namespace. If you hover over it will also show more options to quickly toggle all recipes of that namespace.
 >
@@ -22,4 +22,4 @@ This even includes vanilla crafting, furnace, blast furnace and smoker recipes!
 
 5. Toggle the recipe on/off
 > Vanilla items might have multiple recipes for different workstations. 
-> If you over the recipes you can see their complete key in the lore.
+> If you hover the recipes you can see their complete key in the lore.
