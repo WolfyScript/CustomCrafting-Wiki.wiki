@@ -17,7 +17,7 @@ This even includes vanilla crafting, furnace, blast furnace and smoker recipes!
 > ![](https://cdn.discordapp.com/attachments/491994251341856779/695587270178111518/unknown.png)
 
 4. Find your recipe
-> On the top you can switch between pages with the white/black arrows.
+> On the top you can switch between pages using the white arrow buttons.
 > On the top in the middle is a button that corresponds to the creative tab menus and will filter the recipes accordingly.
 
 5. Toggle the recipe on/off
