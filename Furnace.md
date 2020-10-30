@@ -4,12 +4,12 @@ This is the furnace recipe maker menu :
 
 We can see : 
 
-* In orange the ingredient slot. You can put an ingredient, such as salmon or beef. 
+* **Orange**: Ingredient slot. Put your ingredient/s here. 
 
-* In blue the result slot. If you put a salmon as ingredient, you will get a cooked salmon. 
+* **Blue**: Result slot. Put your result/s here. 
 
-* In red, the time. You can configure how long the recipe make for result. 
+* **Red**: Recipe Time. Configure how long the recipe takes (in ticks). 
 
-* In yellow, the experience reward. When you burn any objet, you get experience. Here you can configure it. 
+* **Yellow**: Experience Button. Configure the experience this recipe outputs. 
 
-* In green, the save button, to save the recipe with a folder and a recipe name. 
+* **Green**: Save button. Save the recipe with to a namespaced key. 
