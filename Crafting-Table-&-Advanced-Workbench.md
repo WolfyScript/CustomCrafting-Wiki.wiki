@@ -26,23 +26,15 @@ The normal recipes and advanced recipes are created via the same GUI.
 5. Save Your recipe:
 > Click on "Save as..." and type in the namespaced key.
 
-> e.g.: `sword emerald_sword`
+> ![Easter-Egg ;-)](https://cdn.discordapp.com/attachments/491994251341856779/695326879242125392/unknown.png)
+
+> Type In the namespaced key! e.g.: `sword emerald_sword`
 
 > Where `sword` is the namespace and `emerald_sword` the key of the recipe.
 
 > There is an "Save" button when you edit a recipe, which will save the recipe with the namespaced key of the recipe you are editing.
 > 
 
+6. Done! Your recipe has been saved! You can test it : 
 
-
-![Easter-Egg ;-)](https://cdn.discordapp.com/attachments/491994251341856779/695326879242125392/unknown.png)
-
-6. Type in the chat the **folder** and the **recipe name**. For my emerald sword, I will type in: 
-
-```
-sword emerald_sword
-```
-
-7. Done! Your recipe has been saved! You can test it : 
-
-![My Craft Work Perfectly !](https://cdn.discordapp.com/attachments/491994251341856779/695327902941577216/unknown.png)
+![Finished Recipe](https://cdn.discordapp.com/attachments/491994251341856779/695327902941577216/unknown.png)
