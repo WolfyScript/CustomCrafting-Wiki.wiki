@@ -8,7 +8,7 @@ They all use the same GUI Creator:
 
 ![?](https://cdn.discordapp.com/attachments/491994251341856779/695631483230224506/unknown.png)
 
-We can see : 
+The Buttons in the GUI: 
 
 * **Orange**: Ingredient slot. Put your ingredient/s here. 
 
