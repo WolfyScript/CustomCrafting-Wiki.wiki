@@ -14,13 +14,7 @@
 
 [Crafting Table & Advanced Workbench](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench)
 
-[Furnace](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
-
-[Blasting](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Blasting)
-
-[Smoking](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Smoking)
-
-[Campfire](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Campfire)
+[Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)
 
 [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
 
