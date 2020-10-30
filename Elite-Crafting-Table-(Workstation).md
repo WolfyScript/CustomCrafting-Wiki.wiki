@@ -1,6 +1,8 @@
-The Elite Workbench is a custom workstation based for crafting recipes with larger recipes than the default 3x3.
+The Elite Workbench is a custom crafting table with a larger recipe grid than the default 3x3.
 
-You can create Elite Workbenches with up to a 6x6 grid.
+You can create Elite Crafting Tables with up to a 6x6 grid.
+
+There is no default Elite Crafting Table, but you can create one yourself and there is no limit on how many you can create.
 
 ## Item Configuration
 
