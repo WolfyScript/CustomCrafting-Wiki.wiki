@@ -25,7 +25,7 @@
 
 
 
-[Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
+[Elite Crafting Recipes](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipes)
 
 
 ## Important : 
