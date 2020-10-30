@@ -1,4 +1,4 @@
-Creating a crafting recipe very easy.
+Creating a crafting recipe is very easy.
 The normal recipes and advanced recipes are created via the same GUI.
 
 1. Open the plugin's GUI with the `/cc` command
@@ -17,10 +17,10 @@ The normal recipes and advanced recipes are created via the same GUI.
 
 > You can Shift + Right-Click on each slot to configure multiple items for the result or variants for ingredients.
 
-
-
 > e.g.:  
 > ![Recipe Example](https://media.discordapp.net/attachments/491994251341856779/695326532909924455/unknown.png)
+
+> **Advanced Crafting Table** Using the condition menu on top you can enable the recipe to only work inside the Advanced Crafting Table. 
 
 5. Save Your recipe:
 > Click on "Save as..." and type.
