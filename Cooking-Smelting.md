@@ -1,4 +1,10 @@
-This is the furnace recipe maker menu : 
+Cooking/Smelting recipes contain the following recipes:
+- Furnace
+- Blast Furnace
+- Smoker
+- Campfire
+
+They all use the same GUI Creator:
 
 ![?](https://cdn.discordapp.com/attachments/491994251341856779/695631483230224506/unknown.png)
 
