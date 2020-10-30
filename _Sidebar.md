@@ -11,7 +11,7 @@
 
 
 ## Workstations
-
+[Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)
 
 ## Custom Recipes
 
