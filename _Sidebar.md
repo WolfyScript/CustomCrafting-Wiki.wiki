@@ -17,7 +17,7 @@
 
 ## Custom Recipes
 
-[Crafting Table & Advanced Workbench](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench)
+[Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipes)
 
 [Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)
 
