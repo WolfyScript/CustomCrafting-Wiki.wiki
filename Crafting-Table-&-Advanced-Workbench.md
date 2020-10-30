@@ -13,12 +13,11 @@ The normal recipes and advanced recipes are created via the same GUI.
 
 4. Configure your recipe: 
 
-> Place the items you want into the ingredient or result slot.
+> Place the items you want into the ingredient and result slot.
 
 > You can Shift + Right-Click on each slot to configure multiple items for the result or variants for ingredients.
 
-![Craftings Slots](https://media.discordapp.net/attachments/491994251341856779/695325714718916628/unknown.png)
-![Result Slot](https://media.discordapp.net/attachments/491994251341856779/695326027068735528/unknown.png)
+
 
 > e.g.:  
 > ![Recipe Example](https://media.discordapp.net/attachments/491994251341856779/695326532909924455/unknown.png)
