@@ -12,7 +12,7 @@
 
 ## Custom Recipe : 
 
-[Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Crafting-Table)
+[Crafting Table & Advanced Workbench](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench)
 
 [Furnace](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Furnace)
 
