@@ -3,20 +3,25 @@
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
 
-## Setup: 
+## Setup
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
 [Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
 
-## Custom Recipe : 
+## Workstations
+
+
+## Custom Recipes
 
 [Crafting Table & Advanced Workbench](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench)
 
 [Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)
 
 [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
+
+
 
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Workbench)
 
