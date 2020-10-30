@@ -17,19 +17,16 @@
 
 ## Custom Recipes
 
-[Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipes)
+[Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipe)
 
 [Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)
 
 [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
 
-
-
-[Elite Crafting Recipes](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipes)
+[Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipe)
 
 
 ## Important : 
-
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
 
