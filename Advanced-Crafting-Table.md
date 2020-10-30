@@ -3,7 +3,8 @@ Other than the Elite Crafting Table, there is only one of it available and you c
 When placed down, the Advanced Crafting Table spawns a particle effect, so you can distinguish it from other crafting tables.
 
 **Vanilla** recipes can be crafted without any extra configuration.
-**Advanced** recipes can only be crafted, when their "Advanced Crafting Table" condition is enabled.
+
+[**Advanced** recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench) can only be crafted, when their "Advanced Crafting Table" condition is enabled.
 
 ### Create a recipe
 They are created through the [Crafting Recipe Creator](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench), but they require the Advanced Crafting Table Condition to be enabled.
