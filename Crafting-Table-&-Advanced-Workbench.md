@@ -23,11 +23,13 @@ The normal recipes and advanced recipes are created via the same GUI.
 > ![Recipe Example](https://media.discordapp.net/attachments/491994251341856779/695326532909924455/unknown.png)
 
 5. Save Your recipe:
-> Click on "Save as..." and type in the namespaced key.
+> Click on "Save as..." and type.
 
-> ![Easter-Egg ;-)](https://cdn.discordapp.com/attachments/491994251341856779/695326879242125392/unknown.png)
+> ![Save Button](https://cdn.discordapp.com/attachments/491994251341856779/695326879242125392/unknown.png)
 
-> Type In the namespaced key! e.g.: `sword emerald_sword`
+> Type In the namespaced key!
+
+> e.g. `sword emerald_sword`
 
 > Where `sword` is the namespace and `emerald_sword` the key of the recipe.
 
