@@ -13,6 +13,8 @@
 ## Workstations
 [Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)
 
+[Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table-(Workstation))
+
 ## Custom Recipes
 
 [Crafting Table & Advanced Workbench](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Crafting-Table-&-Advanced-Workbench)
