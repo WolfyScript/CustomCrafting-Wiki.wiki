@@ -25,8 +25,9 @@
 
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipe)
 
+## GUIs
 
-## Important : 
+## Important
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
 
