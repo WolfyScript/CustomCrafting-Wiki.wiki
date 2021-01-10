@@ -1,4 +1,4 @@
-This page explains and clears up the naming scheme of CustomCrafting that is being used over the plugin and describes the basic features available.
+This page explains and clears up the naming scheme of CustomCrafting that is being used and describes the basic features available.
 
 The goal of CustomCrafting is to make it as easy as possible to create custom recipes and still provide a lot of functionality.
 It provides a complete in-game GUI to create your recipes and items.
