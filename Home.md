@@ -1,4 +1,4 @@
-![](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)
+![banner](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975.png)
 
 
 # Welcome to the official CustomCrafting Wiki !
