@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975.png" alt="CustomCrafting Banner" />
+  <img src="https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/" alt="CustomCrafting Banner" />
 </div>
 
 # Welcome to the official CustomCrafting Wiki !
