@@ -29,6 +29,8 @@
 
 ## GUIs
 
+[Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
+
 ## Important
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
