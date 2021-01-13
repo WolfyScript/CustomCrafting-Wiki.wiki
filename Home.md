@@ -1,6 +1,7 @@
 <div align="center">
   <img src="https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/" alt="CustomCrafting" />
 </div>
+
 ## Welcome to the CustomCrafting Wiki!
 
 CustomCrafting is available for free on SpigotMC.
