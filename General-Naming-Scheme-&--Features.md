@@ -15,6 +15,6 @@ Workstations available in CustomCrafting:
 * **Elite Crafting Table** -- This crafting table uses a custom crafting GUI. It can have up to a 6x6 crafting grid. There is no default one available and it needs to be created using the ItemCreator.
 
 Names that are used in CustomCrafting and this wiki:
-* **NamespaceKey** -- namespaced keys are used to identify and register recipes and items. They are represented in the format `namespace:key`. 
+* **Namespaced Key** -- namespaced keys are used to identify and register recipes and items. They are represented in the format `namespace:key`. 
 They prevent duplicates of other custom items/recipes or vanilla items/recipes. Usually, when asked to type it into the chat, the format `namespace key`(with space instead of a column) is used. (Also see vanilla [Namespaced ID](https://minecraft.gamepedia.com/Namespaced_ID))
-* **CustomItems** -- The items that are created using the ItemCreator and saved in CustomCrafting. They can be accessed using `/cc give <namespaced_key>`. They can be configured with more data like Elite Crafting Table, Recipe Book, etc.
+* **CustomItem** -- The items that are created using the ItemCreator and saved in CustomCrafting. They can be accessed using `/cc give <namespaced_key>`. They can be configured with more data like Elite Crafting Table, Recipe Book, etc.
