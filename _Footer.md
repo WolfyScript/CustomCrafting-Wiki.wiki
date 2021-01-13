@@ -1,8 +1,8 @@
 ***
 
-Do you need help or support? Join our [Discord Server](https://discord.gg/qGhDTSr) !
+Do you need help or found an issue? Join our [Discord Server](https://discord.gg/qGhDTSr) !
 
-Click [here](https://www.spigotmc.org/resources/55883/) to go to the Spigot page
+- [SpigotMC](https://www.spigotmc.org/resources/55883/)
 
-And [here](https://www.patreon.com/wolfyscript) to view the Patreon page.
+- [Patreon](https://www.patreon.com/wolfyscript)
 
