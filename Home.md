@@ -1,4 +1,8 @@
 
-# Welcome to the official CustomCrafting Wiki !
-Here you can find out how to create items and recipes.
-Please use the right-side navigation to chose your tutorial.
+## Welcome to the CustomCrafting Wiki!
+
+CustomCrafting is available for free on SpigotMC.
+You can support this project on Patreon and get the latest updates and priority support.
+
+### Installation
+This is the most important step, as many issue are related to a incomplete setup. This plugin is dependent on other plugins and therefor need to be installed correctly. The installation guide can be found here. 
