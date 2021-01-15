@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="cc_banner.png" alt="CustomCrafting" />
+  <img src="https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/cc_banner.png" alt="CustomCrafting" />
 </div>
 
 ## Welcome to the CustomCrafting Wiki!
