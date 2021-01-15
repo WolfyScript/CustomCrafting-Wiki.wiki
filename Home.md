@@ -17,5 +17,5 @@ The latest version will get most of the features while older supported versions 
 
 ### Terminology & Features
 CustomCrafting uses names and terms that might be exclusive to this plugin like names for specific GUIs, Workstations, etc.
-It is recommended to have a look at [the list of terms](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki) that are used.
+It is recommended to have a look at [the list of terms](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features) that are used.
 Especially for workstations to prevent misconceptions about them. E.g. the difference between Advanced and Elite Crafting Table.
