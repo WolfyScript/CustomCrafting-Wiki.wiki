@@ -7,7 +7,7 @@
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
-[Naming schemes & Feature overview](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/General-Naming-Scheme-&--Features)
+[Terminology & Features](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features)
 
 [Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
