@@ -13,10 +13,10 @@ It also prevents misconceptions about the custom Workstations available in Custo
 * [**Elite Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table) -- This crafting table uses a custom crafting GUI. It can have up to a 6x6 crafting grid. There is no default one available and it needs to be created using the ItemCreator.
 
 ### Items
-* **CustomItem** -- These Items are all the items, which where created in WolfyUtilities or CustomCrafting ItemCreator and are saved with an [NamespacedKey](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/General-Naming-Scheme-%26--Features/_edit#utils--naming-schemes). They can contain special options, that are saved to a config. CustomItems can also work as a link to Items saved in other plugins like Oraxen, MythicMobs. They will save a config value that correspond to the specific plugin and load it accordingly. Changes made to linked Items will be directly applied to the Recipes/CustomItems containing the link. A CustomItem cannot link to itself!
+* **CustomItem** -- These Items are all the items, which where created in WolfyUtilities or CustomCrafting ItemCreator and are saved with an [NamespacedKey](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-%26-Features#utils--naming-schemes). They can contain special options, that are saved to a config. CustomItems can also work as a link to Items saved in other plugins like Oraxen, MythicMobs. They will save a config value that correspond to the specific plugin and load it accordingly. Changes made to linked Items will be directly applied to the Recipes/CustomItems containing the link. A CustomItem cannot link to itself!
 
 * **Recipe Book** -- Item that corresponds to the Recipe Book GUI. It is a default CustomItem provided by CC. 
-* **Advanced Crafting Table** -- This Item as described [above](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/General-Naming-Scheme-%26--Features/_edit#workstations) is the CustomItem for the Advanced Crafting Table Workstation provided by CC.
+* **Advanced Crafting Table** -- This Item as described [above](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-%26-Features#workstations) is the CustomItem for the Advanced Crafting Table Workstation provided by CC.
 
 
 ### Utils & Naming Schemes
