@@ -2,11 +2,11 @@ This page should explain and clear up the names and terms used in CustomCrafting
 It also prevents misconceptions about the custom Workstations available in CustomCrafting.
 
 ### GUI
-* **MainMenu** -- The menu that will open up when executing `/cc`. From here you can go to the Settings and Creators.
-* **RecipeCreator** -- GUI to create all types of recipes. The type depends on the type selected on the MainMenu.
-* **ItemCreator** -- GUI to create Items and CustomItems.
-* [**RecipeList**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List) -- A list of all the custom recipes you created. From here they can be edited, deleted, or disabled. It also displays vanilla recipes, which can be disabled.
-* **Recipe Book** -- GUI that contains all your custom recipes. It allows your players to view the recipes. It can also be accessed via `/recipes`
+* **Main Menu** -- The menu that will open up when executing `/cc`. From here you can go to the Settings and Creators.
+* **Recipe Creator** -- GUI to create all types of recipes. The type depends on the type selected on the MainMenu.
+* **Item Creator** -- GUI to create Items and CustomItems.
+* [**Recipe List**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List) -- A list of all the custom recipes you created. From here they can be edited, deleted, or disabled. It also displays vanilla recipes, which can be disabled.
+* **Recipe Book** -- GUI that contains all your custom recipes. It allows your players to view the recipes. Can be accessed via `/recipes`
 
 ### Workstations
 * [**Advanced Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table) -- This crafting table uses the vanilla crafting GUI. It allows you to craft recipes specifically made for it. There is only one crafting table available and you can't create more.
