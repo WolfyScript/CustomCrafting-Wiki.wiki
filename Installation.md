@@ -1,4 +1,4 @@
-### Before downloading CustomCrafting we need to check that
+### Before downloading CustomCrafting make sure that:
 1. the server is running at least Spigot or Paper
 2. the Minecraft version is 1.14+
 3. all the dependencies are installed
@@ -16,8 +16,9 @@ CustomCrafting can be downloaded via it's SpigotMC homepage [here](https://www.s
 
 1. Put both CC and WU in your `/plugins/` directory.
 2. Restart your server.
-3. Finally, type the `/cc` command to find out if the plugin is installed.
+3. Check the console for any errors and make sure it is loaded.
+4. Finally, use the `/cc` command to make sure it works.
 
-If it opens a GUI interface this setup was successful and you can proceed.
+If the GUI interface opens up this setup was successful and you can proceed.
 
 If you got an error message or nothing happens make sure you followed the steps on the top and install all required dependencies!
