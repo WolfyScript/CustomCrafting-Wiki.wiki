@@ -9,8 +9,8 @@ It also prevents misconceptions about the custom Workstations available in Custo
 * **Recipe Book** -- GUI that contains all your custom recipes. It allows your players to view the recipes. It can also be accessed via `/recipes`
 
 ### Workstations
-* **Advanced Crafting Table** -- This crafting table uses the vanilla crafting GUI. It allows you to craft recipes specifically made for it. There is only one crafting table available and you can't create more.
-* **Elite Crafting Table** -- This crafting table uses a custom crafting GUI. It can have up to a 6x6 crafting grid. There is no default one available and it needs to be created using the ItemCreator.
+* [**Advanced Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table) -- This crafting table uses the vanilla crafting GUI. It allows you to craft recipes specifically made for it. There is only one crafting table available and you can't create more.
+* [**Elite Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table) -- This crafting table uses a custom crafting GUI. It can have up to a 6x6 crafting grid. There is no default one available and it needs to be created using the ItemCreator.
 
 ### Items
 * **CustomItem** -- These Items are all the items, which where created in WolfyUtilities or CustomCrafting ItemCreator and are saved with an [NamespacedKey](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/General-Naming-Scheme-%26--Features/_edit#utils--naming-schemes). They can contain special options, that are saved to a config. CustomItems can also work as a link to Items saved in other plugins like Oraxen, MythicMobs. They will save a config value that correspond to the specific plugin and load it accordingly. Changes made to linked Items will be directly applied to the Recipes/CustomItems containing the link. A CustomItem cannot link to itself!
