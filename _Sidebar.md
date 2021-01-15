@@ -1,4 +1,4 @@
-[![Image](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)](https://www.spigotmc.org/resources/55883/)
+[![SpigotMC](https://www.spigotmc.org/attachments/customcrafting-banner-cropped-png.477975/)](https://www.spigotmc.org/resources/55883/)
 
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
