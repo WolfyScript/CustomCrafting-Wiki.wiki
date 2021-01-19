@@ -1,4 +1,4 @@
-Here you will see how create a 4x4 crafting table, for exemple.
+Here you will see how to create a 4x4 crafting table, for example.
 
 ## Recipe Configuration
 
@@ -22,7 +22,7 @@ To create a custom recipe in we new workbench, follow they step :
 
 ![The Recipe Maker](https://cdn.discordapp.com/attachments/491994251341856779/695581456071917618/unknown.png)
 
-For the exemple, I will make a recipe like this : 
+For the example, I will make a recipe like this : 
 
 ![?](https://cdn.discordapp.com/attachments/491994251341856779/695581857349238784/unknown.png)
 
@@ -32,7 +32,7 @@ For the exemple, I will make a recipe like this :
 
 ![The Save Button](https://cdn.discordapp.com/attachments/491994251341856779/695582229295792178/unknown.png)
 
-6. Type in chat the **folder** and the **recipe name**. For my own exemple, I'll type : 
+6. Type in chat the **folder** and the **recipe name**. For my own example, I'll type : 
 
 ```
 ores emerald_from_diamond
