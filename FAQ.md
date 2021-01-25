@@ -5,6 +5,7 @@ Geyser is not supported by CustomCrafting. There is no way to support Geyser at 
 There is no version for legacy or 1.13 Minecraft versions! Please consider to use the latest Minecraft versions! You could also use plugins like ViaBackwards and ViaRewind to use the latest minecraft version on the server, while allowing players from as low as 1.8 to join the server, however be aware that this might cause issues. Also see [<1.14 notice](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki#minecraft-114-notice)!
 
 ### Why do the recipes don't work and the plugin breaks after using /reload ?
-Never reload CustomCrafting as it might cause issues especially when using 1.14! 
+Never reload CustomCrafting as it might cause issues especially when using 1.14!
+This includes the /reload command and plugins that allow you to disable/enable other plugins!
 CustomCrafting has it's own command to reload the items and recipes, so please use `/cc reload` instead.
 
