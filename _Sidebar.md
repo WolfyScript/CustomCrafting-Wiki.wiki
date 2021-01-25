@@ -35,8 +35,6 @@
 
 ## Important
 
-[Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
-
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
 
 [Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Toggle-Recipes)
