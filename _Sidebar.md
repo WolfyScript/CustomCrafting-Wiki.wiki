@@ -31,6 +31,8 @@
 
 [Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
 
+[Recipe Book](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book)
+
 ## Important
 
 [Knowledge Book](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Knowledge-Book)
