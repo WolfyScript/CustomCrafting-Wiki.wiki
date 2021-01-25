@@ -2,6 +2,8 @@
 
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
+[FAQ](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/FAQ)
+
 
 ## Setup
 
