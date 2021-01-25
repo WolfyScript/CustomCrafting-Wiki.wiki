@@ -20,4 +20,13 @@ Each Category consists of:
 - a `name`.
 - a `description` (Optional)
 - a list of `recipes`, that contains all the NamespacedKeys of the recipes. Recipes with similar results will get merged into one entry.
-- 
+- `itemCategories` contains the item materials that are allowed depending on the creative categories.
+- `materials` contains the specific item materials that are allowed in that category.
+
+These categories are added into specific sections.
+There are two category sections, `main` and `switch`.
+
+- `main` contains the categories that are displayed in the main menu of the Recipe Book. If only one category is available it will skip the main menu and directly display the category.
+- `switch` contains the categories that are present in every main category as a toggle button on the top middle. Clicking that button switches between these categories.
+
+It is recommended to have a look at the original `recipe_book.json` to see how the default categories are setup.
