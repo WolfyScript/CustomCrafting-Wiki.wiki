@@ -1,5 +1,8 @@
 There were a couple of changes in the latest version that might interfere with the usually easy updating.
 
+If you encounter any problems, have a look at the sections below.
+It should hopefully help you updating, if you still encounter errors or issues please join the discord.
+
 ### The folder in which the recipes/items are saved was renamed.
 This should happen automatically, but it seems to not work for some.<br/>
 If you find that your `recipes` folder wasn't renamed to `data`, and/or the `data` folder only contains the default configs do the following:<br/>
