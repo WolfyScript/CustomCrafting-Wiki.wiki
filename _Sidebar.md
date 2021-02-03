@@ -13,6 +13,8 @@
 
 [Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
 
+[Config](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Config)
+
 
 ## Workstations
 [Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)
