@@ -1,10 +1,10 @@
 This is the default config that is being used by CustomCrafting.
-The main settings like command aliases, database connection and more is configured here.
+The main settings like command aliases, database connection, and more are configured here.
 
-**Current config is only for the latest dev-build v1.6.4.6, because it was rearranged and contains a lot of new features!**
+**Current config is only for the latest dev-build v1.6.5.0 because it was rearranged and contains a lot of new features!**
 
 ```yaml
-# Config for CustomCrafting v1.6.4.6
+# Config for CustomCrafting v1.6.5.0
 # -
 # PlaceholderAPI:
 # Identifier: customcrafting
