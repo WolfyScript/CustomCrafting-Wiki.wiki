@@ -1,4 +1,4 @@
-[![SpigotMC](https://static.spigotmc.org/img/spigot.png)](https://www.spigotmc.org/resources/55883/)
+[<img width="64px" src="https://static.spigotmc.org/img/spigot.png" alt="SpigotMC"/>](https://www.spigotmc.org/resources/55883/)
 
 [Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
 
