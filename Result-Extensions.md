@@ -1,7 +1,6 @@
 ### This doc is for CustomCrafting v1.6.5.9+ only!
 
-### Extensions can be executed on crafting, smelting, and more recipe types. <br>There are three default extensions available: Commands, MythicMobs Mob, and Sound.
-
+### Extensions can be executed on crafting, smelting, and more recipe types. <br>
 They need to be configured inside the config file of the recipe due to their complexity.
 
 They are added to the extension array in the result options.
@@ -27,6 +26,10 @@ Common options that every extension has, are outer_radius and inner_radius. <br>
   ...
 }
 ```
+
+# Included Extensions
+
+### There are three default extensions available: Commands, MythicMobs Mob, and Sound.
 
 ## Command Extension
 Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.
@@ -89,13 +92,16 @@ Spawn Mobs from MythicMobs on completetion of the craft.
 }
 ```
 
+<br>
+<br>
+
 # Custom Extensions
 
 If you would like to create your own extension you can code one yourself and register it into CustomCrafting.
 
 First you need to extend the ResultExtension abstract class:
 ```java
-me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension
+import me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension;
 ```
 An example Extension looks like that.<br>
 It is serialized/deserialized using Jackson, so you need to use annotations like @JsonIgnore if you don't want specific variables to be serialized.<br>
@@ -139,7 +145,7 @@ public class ExampleResultExtension extends ResultExtension {
 ```
 To register is you need to use the Registry of CustomCrafting.
 ```java
-me.wolfyscript.customcrafting.Registry.RESULT_EXTENSIONS
+import me.wolfyscript.customcrafting.Registry;
 ```
 Then just register a new instance of your Extension in your plugins **onLoad()**!
 ```java
