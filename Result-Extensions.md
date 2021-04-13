@@ -74,3 +74,16 @@ Play sound on completion of the crafting.
 `nearPlayer`: Plays the sound for all players in the area around the player that caused the execution.<br>
 `nearWorkstation`: Plays the sound for all players in the area around the workstation (furnace, etc.) that caused the execution.<br>
 `onBlock`: Plays the sound on the actual block.
+
+##MythicMobs (Mob) Extension
+
+# Custom Extensions
+
+If you would like to create your own extension you can code one yourself and register it into CustomCrafting.
+
+First you need to extend the ResultExtension abstract class:
+```java
+me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension
+```
+
+
