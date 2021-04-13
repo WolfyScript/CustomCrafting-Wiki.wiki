@@ -1,6 +1,6 @@
 ### This doc is for CustomCrafting v1.6.5.9+ only!
 
-### Extensions can be executed on crafting, smelting and more recipe types. <br>There are three default extensions available: Commands, MythicMobs Mob, and Sound.
+### Extensions can be executed on crafting, smelting, and more recipe types. <br>There are three default extensions available: Commands, MythicMobs Mob, and Sound.
 
 They need to be configured inside the config file of the recipe due to their complexity.
 
@@ -17,8 +17,8 @@ They are added to the extension array in the result options.
 }
 ```
 
-Each Extension has it's unique NamespacedKey that identifies which one to use. <br>You can have as many extension with the same key as you need, so that you can use the same extension with different settings.<br>
-Common options that every extension has is outer_radius and inner_radius. <br>They are used to configure the affected area, like in which players are detected or where to spawn mobs for example. The implementation depends mainly on the extensions.
+Each Extension has its unique NamespacedKey that identifies which one to use. <br>You can have as many extensions with the same key as you need so that you can use the same extension with different settings.<br>
+Common options that every extension has, are outer_radius and inner_radius. <br>They are used to configure the affected area, like in which players are detected or where to spawn mobs for example. The implementation depends mainly on the extensions.
 ```json
 {
   "key": "namespace:key",
@@ -29,7 +29,7 @@ Common options that every extension has is outer_radius and inner_radius. <br>Th
 ```
 
 ## Command Extension
-Allows to execute commands when a craft is completed. You can run commands inside the console or let the player run the command.
+Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.
 ```json
 {
     "key" : "customcrafting:command",
@@ -99,7 +99,7 @@ me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension
 ```
 An example Extension looks like that.<br>
 It is serialized/deserialized using Jackson, so you need to use annotations like @JsonIgnore if you don't want specific variables to be serialized.<br>
-It requires a default constructor. A copy constructor with an clone() method is recommended too.
+It requires a default constructor. A copy constructor with a clone() method is recommended too.
 ```java
 public class ExampleResultExtension extends ResultExtension {
 
