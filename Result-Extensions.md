@@ -50,7 +50,7 @@ Allows to execute commands when a craft is completed. You can run commands insid
 If you have PlaceholderAPI installed you can use placeholders inside the commands too.
 
 ## Sound Extension
-Play sound on completion of the crafting.
+Play sound on completion of the craft.
 ```json
 {
     "key" : "customcrafting:sound",
@@ -77,6 +77,17 @@ Play sound on completion of the crafting.
 `onBlock`: Plays the sound on the actual block.
 
 ## MythicMobs (Mob) Extension
+Spawn Mobs from MythicMobs on completetion of the craft.
+```json
+{
+    "key" : "customcrafting:mythicmobs/mob_spawn",
+    "outer_radius" : [ 0.0, 0.0, 0.0 ],
+    "inner_radius" : [ 0.0, 0.0, 0.0 ],
+    "mobName" : "MobName",
+    "mobLevel" : 10,
+    "offset" : [ 0.5, 1.0, 0.5 ]
+}
+```
 
 # Custom Extensions
 
@@ -95,7 +106,8 @@ public class ExampleResultExtension extends ResultExtension {
     private int testValue;
 
     public ExampleResultExtension () {
-        super(new NamespacedKey("customcrafting", "example"));
+        super(new NamespacedKey("your_namespace", "example")); 
+        //NamespacedKey must be unique! It is recommended to use your plugin name as the namespace (lowercase, underscores instead of spaces!).
     }
 
     public ExampleResultExtension (ExampleResultExtension extension) {
@@ -125,4 +137,7 @@ public class ExampleResultExtension extends ResultExtension {
 
 }
 ```
+To register is you need to use the Registry of CustomCrafting.
+```java
 
+```
