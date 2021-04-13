@@ -76,7 +76,7 @@ Play sound on completion of the crafting.
 `nearWorkstation`: Plays the sound for all players in the area around the workstation (furnace, etc.) that caused the execution.<br>
 `onBlock`: Plays the sound on the actual block.
 
-##MythicMobs (Mob) Extension
+## MythicMobs (Mob) Extension
 
 # Custom Extensions
 
@@ -86,5 +86,43 @@ First you need to extend the ResultExtension abstract class:
 ```java
 me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension
 ```
+An example Extension looks like that.<br>
+It is serialized/deserialized using Jackson, so you need to use annotations like @JsonIgnore if you don't want specific variables to be serialized.<br>
+It requires a default constructor and a copy constructor with an clone() method is recommended too.
+```java
+public class ExampleResultExtension extends ResultExtension {
 
+    private int testValue;
+
+    public ExampleResultExtension () {
+        super(new NamespacedKey("customcrafting", "example"));
+    }
+
+    public ExampleResultExtension (ExampleResultExtension extension) {
+        super(extension);
+        this.testValue = extension.testValue;
+    }
+
+    @Override
+    public void onWorkstation(Block block, @Nullable Player player) {
+        //Only called when a workstation block exists
+    }
+
+    @Override
+    public void onLocation(Location location, @Nullable Player player) {
+        //Called when a craft is completed by either a player or Workstation
+    }
+
+    @Override
+    public void onPlayer(@NotNull Player player, Location location) {
+        //Only called when a Player exists that caused the craft
+    }
+
+    @Override
+    public ExampleResultExtension clone() {
+        return new ExampleResultExtension(this);
+    }
+
+}
+```
 
