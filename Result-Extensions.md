@@ -1,3 +1,5 @@
+### This doc is for CustomCrafting v1.6.5.9+ only!
+
 ### Extensions can be executed on crafting, smelting and more recipe types. <br>There are three default extensions available: Commands, MythicMobs Mob, and Sound.
 
 They need to be configured inside the config file of the recipe due to their complexity.
@@ -63,3 +65,12 @@ Play sound on completion of the crafting.
     "onBlock" : true
 }
 ```
+`outer/inner_radius`: Configure the area where to look for players to play the sound for.<br>
+`sound`: The Sound to play.<br>
+`volume`: The volume of the sound.<br>
+`pitch`: The pitch of the sound.<br>
+`soundCategory`: In which category the sound belongs.<br>
+`forPlayer`: Plays the sound for the player that caused the execution.<br>
+`nearPlayer`: Plays the sound for all players in the area around the player that caused the execution.<br>
+`nearWorkstation`: Plays the sound for all players in the area around the workstation (furnace, etc.) that caused the execution.<br>
+`onBlock`: Plays the sound on the actual block.
