@@ -99,7 +99,7 @@ me.wolfyscript.customcrafting.utils.recipe_item.extension.ResultExtension
 ```
 An example Extension looks like that.<br>
 It is serialized/deserialized using Jackson, so you need to use annotations like @JsonIgnore if you don't want specific variables to be serialized.<br>
-It requires a default constructor and a copy constructor with an clone() method is recommended too.
+It requires a default constructor. A copy constructor with an clone() method is recommended too.
 ```java
 public class ExampleResultExtension extends ResultExtension {
 
@@ -139,5 +139,14 @@ public class ExampleResultExtension extends ResultExtension {
 ```
 To register is you need to use the Registry of CustomCrafting.
 ```java
-
+me.wolfyscript.customcrafting.Registry.RESULT_EXTENSIONS
 ```
+Then just register a new instance of your Extension in your plugins **onLoad()**!
+```java
+@Override
+public void onLoad() {
+    getLogger().info("Registering Result Extension");
+    Registry.RESULT_EXTENSIONS.register(new ExampleResultExtension());
+}
+```
+After that you can use it in your recipes like any other Extension.
