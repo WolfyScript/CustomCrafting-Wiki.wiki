@@ -1,0 +1,65 @@
+### Extensions can be executed on crafting, smelting and more recipe types. <br>There are three default extensions available: Commands, MythicMobs Mob, and Sound.
+
+They need to be configured inside the config file of the recipe due to their complexity.
+
+They are added to the extension array in the result options.
+```json
+"result": {
+    "items": [],
+    "tags": [],
+    "extensions": [
+        { }, 
+        { },
+        ...
+    ]
+}
+```
+
+Each Extension has it's unique NamespacedKey that identifies which one to use. <br>You can have as many extension with the same key as you need, so that you can use the same extension with different settings.<br>
+Common options that every extension has is outer_radius and inner_radius. <br>They are used to configure the affected area, like in which players are detected or where to spawn mobs for example. The implementation depends mainly on the extensions.
+```json
+{
+  "key": "namespace:key",
+  "outer_radius": [0.0, 0.0, 0.0],
+  "inner_radius": [0.0, 0.0, 0.0],
+  ...
+}
+```
+
+## Command Extension
+Allows to execute commands when a craft is completed. You can run commands inside the console or let the player run the command.
+```json
+{
+    "key" : "customcrafting:command",
+    "outer_radius" : [ 0.0, 0.0, 0.0 ],
+    "inner_radius" : [ 0.0, 0.0, 0.0 ],
+    "consoleCommands" : [ "say hi %player%", "effect give %player% minecraft:strength 100 100" ],
+    "playerCommands" : [ ],
+    "nearPlayer" : true,
+    "nearWorkstation" : true
+}
+```
+`outer and inner radius`: Configure the area where to look for players to run the command on.<br>
+`consoleCommands`: Commands that are executed in the console.<br>
+`playerCommands`: Commands that are executed by the player.<br>
+`nearPlayer`: Runs the commands for all players in the configured area around the player that caused the execution.<br>
+`nearWorkStation`: Runs the commands for all players in the configured area around the workstation (furnace, etc.) that caused the execution.
+
+
+## Sound Extension
+Play sound on completion of the crafting.
+```json
+{
+    "key" : "customcrafting:sound",
+    "outer_radius" : [ 0.0, 0.0, 0.0 ],
+    "inner_radius" : [ 0.0, 0.0, 0.0 ],
+    "sound" : "BLOCK_ANVIL_USE",
+    "volume" : 1.0,
+    "pitch" : 1.0,
+    "soundCategory" : "BLOCKS",
+    "forPlayer" : false,
+    "nearPlayer" : false,
+    "nearWorkstation" : false,
+    "onBlock" : true
+}
+```
