@@ -49,7 +49,7 @@ If you have PlaceholderAPI installed you can use placeholders inside the command
 `consoleCommands`: Commands that are executed in the console.<br>
 `playerCommands`: Commands that are executed by the player.<br>
 `nearPlayer`: Runs the commands for all players in the configured area around the player that caused the execution.<br>
-`nearWorkStation`: Runs the commands for all players in the configured area around the workstation (furnace, etc.) that caused the execution.
+`nearWorkstation`: Runs the commands for all players in the configured area around the workstation (furnace, etc.) that caused the execution.
 
 
 ## Sound Extension
