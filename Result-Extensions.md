@@ -32,7 +32,8 @@ Common options that every extension has, are outer_radius and inner_radius. <br>
 ### There are three default extensions available: Commands, MythicMobs Mob, and Sound.
 
 ## Command Extension
-Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.
+Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.  
+If you have PlaceholderAPI installed you can use placeholders inside the commands too.
 ```json
 {
     "key" : "customcrafting:command",
@@ -50,7 +51,6 @@ Allows executing commands when a craft is completed. You can run commands inside
 `nearPlayer`: Runs the commands for all players in the configured area around the player that caused the execution.<br>
 `nearWorkStation`: Runs the commands for all players in the configured area around the workstation (furnace, etc.) that caused the execution.
 
-If you have PlaceholderAPI installed you can use placeholders inside the commands too.
 
 ## Sound Extension
 Play sound on completion of the craft.
