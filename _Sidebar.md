@@ -39,11 +39,11 @@
 
 [Recipe Book](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book)
 
-## Important
+## Misc
 
 [Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
 
-[Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Toggle-Recipes)
+[Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
 
 
 ## Contact
