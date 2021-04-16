@@ -33,7 +33,7 @@ Common options that every extension has, are outer_radius and inner_radius. <br>
 
 ## Command Extension
 Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.  
-If you have PlaceholderAPI installed you can use placeholders inside the commands too.
+If you have PlaceholderAPI installed you can use placeholders inside the commands too, else you only have the `%player%` placeholder.
 ```json
 {
     "key" : "customcrafting:command",
