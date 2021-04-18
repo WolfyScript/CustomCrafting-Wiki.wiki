@@ -6,7 +6,7 @@ These items are saved to a config file and contain an id, so they can be identif
 - They perform (way) better in recipes because it only has to check for one NBT Tag.
 - Players can rename or enchant the item and then still use it inside recipes.  
 - You can change the item later on and it'll be updated in all the recipes it's used in.
-- They have extra 
+- They have extra settings like custom durability and more.
 <br>
 
 ### Create & Save
