@@ -20,13 +20,13 @@ CustomCrafting has its own command to reload the items and recipes, so please us
 The Advanced and Elite Crafting Tables are very different! You can find their functionality [here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features#workstations)!
 
 -----
-### Is it possible to make a recipe to give multiple items?
+### Is it possible to make a recipe to have multiple item results?
 Yes, it is, but only one item at a time.  
 __Stacked Result__  
 They are just the same item stacked like you are used to in Minecraft.  
 __Weighted Results__  
 When **Shift-right-clicking** the result slot in the GUI you can set multiple items from which one is chosen at random.  
-They are weighted, so the more you add one item the higher the possiblity it will be chosen.
+They are weighted, so the more you add one item the higher the possibility it will be chosen.
 
 -----
 ### 
