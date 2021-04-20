@@ -34,3 +34,7 @@ Make sure you are using the same items which you used to create the recipe, the 
 Try to execute the `/cc reload` command. If you still can't craft your recipe, try restarting the server, sometimes when you add recipes or edit them, the server needs to restart so that it registers the new recipes.
 Still not able to craft?
 Ask us for help on the discord.
+
+-----
+### How can I disable recipes?
+To toggle a recipe (vanilla or custom) follow the tutorial of the [Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
