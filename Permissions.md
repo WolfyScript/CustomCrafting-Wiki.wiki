@@ -26,9 +26,9 @@ Listed below are all the permissions that you can use to configure which GUIs, C
 
 ## Permissions for the GUIs:
 
-### MainMenu
-
 - customcrafting.inv.*
+
+### MainMenu
 - customcrafting.inv.none.*
 - customcrafting.inv.none.main_menu
 - customcrafting.inv.none.item_editor
@@ -50,7 +50,7 @@ Listed below are all the permissions that you can use to configure which GUIs, C
 - customcrafting.inv.recipe_creator.conditions
 - customcrafting.inv.recipe_creator.variants
 
-### KnowledgeBook
+### Recipe Book
 
 - customcrafting.inv.recipe_book.*
 
