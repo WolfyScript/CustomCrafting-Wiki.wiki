@@ -29,4 +29,8 @@ When **Shift-right-clicking** the result slot in the GUI you can set multiple it
 They are weighted, so the more you add one item the higher the possibility it will be chosen.
 
 -----
-### 
+### I have made a recipe, but it doesn't work!
+Make sure you are using the same items which you used to create the recipe, the NBT data is the same.  
+Try to execute the `/cc reload` command. If you still can't craft your recipe, try restarting the server, sometimes when you add recipes or edit them, the server needs to restart so that it registers the new recipes.
+Still not able to craft?
+Ask us for help on the discord.
