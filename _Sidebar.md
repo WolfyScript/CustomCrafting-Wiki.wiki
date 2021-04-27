@@ -9,7 +9,7 @@
 
 [Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
 
-[Udating to v1.6.5](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating-to-v1.6.5.0)
+[Updating](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating)
 
 [Terminology & Features](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features)
 
