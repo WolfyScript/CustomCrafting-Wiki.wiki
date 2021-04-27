@@ -1,0 +1,16 @@
+Depending on the version you are updating from you need to do some setup to transfer your data.  
+**Something you should always do before updating is a Backup! Backup the plugins folder or if you use a database for your recipes/items backup them!**
+
+
+## Updating from 1.6.5.x
+When updating to 1.6.6.0 you can simply install the update and the plugin will convert the data for you.  
+**[Breaking changes in 1.6.6.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Breaking-Changes-%7C-v1.6.6.0)!**
+
+## Updating from 1.6.4.0
+Make sure all your recipes and item configs are up to date. For that run `/recipes save` in-game.  
+After that, you can proceed to update to 1.6.5.x or later.  
+**[Breaking Changes in v1.6.5.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Breaking-Changes-%7C-v1.6.5.0)!**
+
+## Updating from 1.6.3.0 or older
+It is required to update to **CustomCrafting 1.6.4.0** and **WolfyUtilities 1.6.2.19** first.  
+After that follow the section [Updating from 1.6.4.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/_new#updating-from-1640) above to prepare for further updates!
