@@ -14,8 +14,8 @@ Listed below are all the permissions that you can use to configure which GUIs, C
 ## Default permissions for recipes:
 > For many recipes you can set your own permission string via the Conditions settings.
 > 
-- customcrafting.craft.<namespace>
-- customcrafting.craft.<namespace>.<recipe_name>
+- customcrafting.craft.<namespace&gt;
+- customcrafting.craft.<namespace&gt;.<recipe_name&gt;
 
 ## Permission to use the knowledge book item:
 
