@@ -19,3 +19,18 @@ Make sure to only use the items you got via `/cc give` to create the recipe.
 (The GUI will look for the id and save it accordingly).  
 
 Then when crafting the recipe you also need use the item that contains the id and it should all work fine.
+
+## Features
+
+### Custom Durability
+Choose the `Custom Durability & Damage` option in the ItemCreator.  
+There you have the option to set the Durability, Tag, and Damage.
+
+It will **not** change the vanilla durability! that's not possible!.  
+If you set the custom durability the vanilla damage of the item will be changed according to the percentage of the custom damage and durability.  
+To view the custom durability you need to set a tag like `&r&fDurability: %dur%/%max_dur%`.
+There are two placeholders you can use:   
+`%dur%` - The current durability with the damage included.  
+`%max_dur%` - The maximum durability.  
+
+
