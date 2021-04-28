@@ -1,8 +1,8 @@
 This is the default config that is being used by CustomCrafting.
 The main settings like command aliases, database connection, and more are configured here.
 
-**Current config is only for the latest v1.6.5.0 because it was rearranged and contains a lot of new features!**
-
+**Current config is only for the latest v1.6.5.0 because it was rearranged and contains a lot of new features!**  
+**Some settings (like custom_items.update) are only available in v1.6.6.0!**
 ```yaml
 # Config for CustomCrafting v1.6.5.0
 # -
@@ -65,6 +65,9 @@ crafting_table:
 
 recipe_book:
   reset: false            # If the recipe book item should be reset on each server start. This means the config is replaced with a new version.
+
+custom_items:
+  update: true            # Use this option if you have saved CustomItems and your players got them in their inventory. Each time a Player joins the server it will try to update the CustomItems.
 
 recipes:
   lockdown: false         # Used to block any kind of custom recipe. If enabled no one will be able to craft any custom recipe anymore.
