@@ -38,3 +38,7 @@ Ask us for help on the discord.
 -----
 ### How can I disable recipes?
 To toggle a recipe (vanilla or custom) follow the tutorial of the [Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
+
+-----
+### Does the plugin have a custom recipe book where I can view all the recipes?
+Yup! You can use `/recipes` or get the book item using `/cc give <player> customcrafting:recipe_book`
