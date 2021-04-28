@@ -2,6 +2,10 @@
 You can download the plugin from SpigotMC and it requires WolfyUtilities as a dependency. Follow the installation steps [here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Installation).
 
 ------
+### Where can I find all the commands and permissions of the plugin?
+You can find all of the commands and permissions listed on the SpigotMC page. You can find a list of all permissions [here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Permissions)!
+
+------
 ### Why are the recipes not working for Bedrock users via Geyser?
 Geyser is not supported by CustomCrafting. There is no way to support Geyser at this point due the crafting differences between Java and Bedrock!  
 
