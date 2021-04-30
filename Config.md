@@ -59,9 +59,6 @@ database:
 crafting_table:
   enable: true            # If the advanced crafting table is enabled or not.
   reset: true             # If the crafting table item should be reset on each server start. This means the config is replaced with a new version.
-  craft_sound:            # Sound when crafting an custom recipe! Currently not implemented (yet)!
-    enable: false
-    sound: "block.lava.extinguish"
 
 recipe_book:
   reset: false            # If the recipe book item should be reset on each server start. This means the config is replaced with a new version.
