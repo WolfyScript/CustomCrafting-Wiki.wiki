@@ -25,7 +25,7 @@
 - [Recipe Book](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book)
 
 ### Misc
-- [Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
+
 
 ### Contact
 [![Discord](https://cdn.discordapp.com/attachments/491994251341856779/695374841741705276/discord.png)](https://discord.gg/qGhDTSr)
