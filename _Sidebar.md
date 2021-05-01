@@ -24,9 +24,6 @@
 - [Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)  
 - [Recipe Book](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book)
 
-### Misc
-
-
 ### Contact
 [![Discord](https://cdn.discordapp.com/attachments/491994251341856779/695374841741705276/discord.png)](https://discord.gg/qGhDTSr)
 [  ![Patreon](https://cdn.discordapp.com/attachments/491994251341856779/695374841968328714/patreon.png)](https://www.patreon.com/wolfyscript)
