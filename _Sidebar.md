@@ -1,7 +1,6 @@
 [<img width="64px" src="https://static.spigotmc.org/img/spigot.png" alt="SpigotMC"/>](https://www.spigotmc.org/resources/55883/)
 
-[Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)
-
+[Home](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Home)  
 [FAQ](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/FAQ)
 
 
@@ -15,24 +14,19 @@
 
 
 ## Workstations
-[Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)
-
+[Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)  
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table)
 
 ## Custom Recipes
 
-[Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipe)
-
-[Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)
-
-[Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)
-
+[Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipe)  
+[Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)  
+[Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)  
 [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipe)
 
 ## GUIs
 
-[Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
-
+[Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)  
 [Recipe Book](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book)
 
 ## Misc
