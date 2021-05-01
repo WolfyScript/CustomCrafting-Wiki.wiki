@@ -34,9 +34,7 @@ For the example, I will make a recipe like this :
 
 6. Type in chat the **folder** and the **recipe name**. For my own example, I'll type : 
 
-```
-ores emerald_from_diamond
-```
+> ```/wui ores emerald_from_diamond```
 
 8. Finish ! You recipe is now operational !
 
