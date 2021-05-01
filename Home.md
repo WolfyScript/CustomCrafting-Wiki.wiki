@@ -1,10 +1,9 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/cc_banner.png" alt="CustomCrafting" />
-</div>
+</div>   
 
 ## Welcome to the CustomCrafting Wiki!
-
-CustomCrafting is available for free on SpigotMC.
+CustomCrafting is available for free on SpigotMC.  
 You can support this project on Patreon and get the latest updates and priority support.
 
 ### Installation
