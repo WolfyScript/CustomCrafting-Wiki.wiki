@@ -7,15 +7,11 @@
 
 ## Setup
 
-[Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)
-
-[Updating](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating)
-
-[Terminology & Features](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features)
-
-[Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)
-
-[Config](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Config)
+[Installation](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Installation)  
+[Terminology & Features](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-&-Features)  
+[Permissions List](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Permissions)  
+[Config](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Config)  
+[Updating](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating)  
 
 
 ## Workstations
