@@ -37,7 +37,7 @@ It is recommended to have a look at the original `recipe_book.json` to see how t
 You can edit the `recipe_book.json` any time and update it in-game using `/cc reload`.
 
 There are two sections available in the `recipe_book.json`.  
-The `categories` section contains all the categories that are displayed on the main menu of the Recipe Book.  
+The `categories` section contains all the categories that are displayed on the main menu of the Recipe Book. If only one is available it will skip the main menu and will open the category directly.  
 The `filters` section is for the filters, that are displayed on the bottom middle of each category, and filter the recipes of a category.  
 
 Each section has a `sort` list that allows you to specify the order of the category/filter.
