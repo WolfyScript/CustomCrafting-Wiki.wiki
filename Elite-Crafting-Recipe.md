@@ -4,11 +4,9 @@ Here you will see how to create a 4x4 crafting table, for example.
 
 To create a custom recipe in we new workbench, follow they step : 
 
-1. Open the plugin's GUI by taping : 
+1. Open the plugin's GUI by typing in: 
 
-```
-/cc studio
-```
+> `/cc`
 
 2. Click on  the "Elite Workbench Recipe" Item : 
 
