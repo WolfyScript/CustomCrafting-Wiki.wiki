@@ -41,8 +41,6 @@
 
 ## Misc
 
-[Error](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Error)
-
 [Toggle Custom/Vanilla Recipes](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)
 
 
