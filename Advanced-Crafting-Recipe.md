@@ -29,7 +29,7 @@ The normal recipes and advanced recipes are created via the same GUI.
 
 > Type In the namespaced key!
 
-> e.g. `sword emerald_sword`
+> e.g. `/wui sword emerald_sword`
 
 > Where `sword` is the namespace and `emerald_sword` the key of the recipe.
 
