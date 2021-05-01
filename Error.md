@@ -1,4 +1,4 @@
-Here you can find and solve your error. If, even after following these explanations, the errors are still there, contact the developer via Discord (`WolfyScript#7517`).
+Here you can find and solve your error. If, even after following these explanations, the errors are still there, visit the Discord Server.
 
 ## An Internal Error Occured...
 
