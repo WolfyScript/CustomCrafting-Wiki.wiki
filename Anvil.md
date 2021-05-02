@@ -1,23 +1,23 @@
 Anvil recipes are easily created via the GUI. However, the RecipeCreator does contain more options at first glance and might be overwhelming.
 
 #### 1. Choose the Anvil setting on the main menu
-> image_01
+> ![The Main CC Menu](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/anvil/01.png)
 
 ### 2. Configure the Anvil Recipe
-image_02  
+![Anvil RecipeCreator](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/anvil/02.png)  
 At least one of the two ingredient slots must have an item!  
 If you leave one of the ingredients empty it will allow any item in that slot.   
 
-The result can be configured with the following Modes:
+#### The result can be configured with the following Modes:
 - `RESULT`: You can set a result item or tag etc. (Shift + right-click on the result slot for more options). It ignores the blocking options because it always blocks renaming, enchanting, and repairing!
 - `NONE`: It Will act as a normal Anvil recipe. It takes the left ingredient and then edits that.
 - `DURABILITY`: The same as `NONE` but with the addition of durability setting. You can set by how much the durability is going to be increased/decreased.
 
-Blocking options:  
+#### Blocking options:  
 These options are only applied if the Mode is set to `NONE` or `DURABILITY`.  
 They allow you to block enchanting, renaming, and repairing of the left ingredient. 
 
-Repair Cost:
+#### Repair Cost:  
 Anvil recipes require at least a repair cost of 1 level to work properly!  
 You can configure how many levels are required, the default is 1 level.  
 
