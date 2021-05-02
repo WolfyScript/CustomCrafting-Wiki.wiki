@@ -13,3 +13,9 @@ This feature can be disabled anytime in the config.yml:
 custom_items:
     update: false
 ```
+
+### Recipe Priority changes
+The Recipe Priority has been reversed to make more sense.  
+Recipes with the `HIGHEST` priority are now checked first.  
+Recipes with the `LOWEST` priority are now checked last.  
+More info [here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipes-Common-Settings#priority).
