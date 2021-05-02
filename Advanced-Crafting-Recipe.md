@@ -22,4 +22,4 @@ The normal recipes and advanced recipes are created via the same GUI.
 > If you are editing a recipe it will also display a "Save" button, which will save the recipe with the namespaced key of the recipe you are editing.
 
 #### 6. Done! Your recipe has been saved! You can test it :  
-![Finished Recipe](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/advanced_crafting_recipe/03.png)
+> ![Finished Recipe](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/advanced_crafting_recipe/03.png)
