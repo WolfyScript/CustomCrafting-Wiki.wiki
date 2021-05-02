@@ -10,7 +10,7 @@
 - [Config](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Config)  
 - [Updating](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating)  
 
-### Workstations
+### Special Workstations
 - [Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)  
 - [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table)
 
