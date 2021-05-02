@@ -11,6 +11,7 @@
 - [Updating](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating)  
 
 ### Custom Recipes
+- Common RecipeCreator Settings
 - [Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipe)  
 - [Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)  
 - [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)  
