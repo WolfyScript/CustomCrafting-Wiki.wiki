@@ -22,4 +22,7 @@ In v1.6.6.0+ the results are no longer saved as arrays but instead as objects in
     "extensions" : [ ]
 }
 ```
-For tags you need to use the format `minecraft:<tag_name>`. See [here](https://minecraft.fandom.com/wiki/Tag#Items) for a list of tag names! You can only use item tags! 
+For tags, you need to use the format `minecraft:<tag_name>`. See [here](https://minecraft.fandom.com/wiki/Tag#Items) for a list of tag names! You can only use item tags! 
+
+## Target
+This feature is not yet implemented and is still WIP. It is planned for future updates to manipulate the result depending on the ingredient/s.
