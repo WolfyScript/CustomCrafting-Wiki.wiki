@@ -1,5 +1,12 @@
 All kinds of recipes have common settings, which are present in any RecipeCreator.
 
+## Result & Ingredient
+Of course, each recipe contains these settings, they are the main part of a recipe.  
+The slots might look simple, but you can `shift + right-click` them to open up advanced settings.  
+(Not all recipes allow that though!)  
+Once open you have access to Tags and more. See [Ingredient](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Ingredient) and [Result](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Result) Options.
+
+
 ## Conditions
 They can be used to further limit the usage of recipes. 
 
