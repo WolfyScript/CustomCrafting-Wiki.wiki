@@ -14,4 +14,4 @@ After that, you can proceed to update to 1.6.5.x or later.
 ## Updating from 1.6.3.0 or older
 First, make sure you are using at least Minecraft 1.14!  
 It is required to update to **CustomCrafting 1.6.4.0** and **WolfyUtilities 1.6.2.19** first.  
-After that follow the section [Updating from 1.6.4.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/_new#updating-from-1640) above to prepare for further updates!
+After that follow the section [Updating from 1.6.4.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/#updating-from-1640) above to prepare for further updates!
