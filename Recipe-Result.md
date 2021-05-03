@@ -1,6 +1,7 @@
 The result is usually used to set one Item at a time, but they can contain multiple items.
 
-To set multiple items you can shift + right-click on the result slot and it will open the Result Options menu.
+To set multiple items you can shift + right-click on the result slot and it will open the Result Options menu.  
+![Result Options](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/result_options/01.png)
 
 With the 1.6.6.0 update, you can also add a lot more than just items.  
 
