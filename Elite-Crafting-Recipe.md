@@ -1,41 +1,23 @@
-Here you will see how to create a 4x4 crafting table, for example.
+To create a custom recipe for the new Elite Crafting Table, follow these steps: 
 
-## Recipe Configuration
+#### 1. Choose the "Elite Workbench Recipe" setting:  
+> ![The Elite Workbench Setting](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/elite_crafting_table/01.png)
 
-To create a custom recipe in we new workbench, follow they step : 
+#### 2. Click on "Create" (only v1.6.5.x or older).
 
-1. Open the plugin's GUI by typing in: 
+#### 3. Configure the recipe:
+> Place the items you want into the ingredient and result slot.  
+> You can Shift + Right-Click on each slot to configure multiple items for the result or variants for ingredients.  
+> ![The Recipe Maker](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/elite_crafting_table/02.png)  
+> If your Elite Workbench is 4x4, you will not be able to make a 6x6 recipe.  
+> **The ingredients you put in will be automatically shrunken so they fit the smallest possible grid!**  
+> For example:   
+> ![Example](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/elite_crafting_table/03.png)  
+> This recipe can be crafted in an EWB with a 4x4 or bigger grid.
 
-> `/cc`
+#### 4. Click on "Save As..." and type in the namespaced key for the recipe:
+> e.g.: ```/wui ores emerald_from_diamond```  
+> If you are editing a recipe it will also display a "Save" button, which will save the recipe with the namespaced key of the recipe you are editing.
 
-2. Click on  the "Elite Workbench Recipe" Item : 
-
-![The Elite Workbench Item](https://media.discordapp.net/attachments/491994251341856779/695580419579576330/unknown.png)
-
-3. Click on "Create Recipe" Item : 
-
-![Elite Workbench recipe selector](https://media.discordapp.net/attachments/491994251341856779/695580696575737896/unknown.png)
-
-4. Use the 6x6 slots on the right (red) to make your recipe. Keep in mind that if your Elite Workbench is 4x4, you will not be able to make a 6x6 recipe. Then use the left (blue) slot for the result : 
-
-![The Recipe Maker](https://cdn.discordapp.com/attachments/491994251341856779/695581456071917618/unknown.png)
-
-For the example, I will make a recipe like this : 
-
-![?](https://cdn.discordapp.com/attachments/491994251341856779/695581857349238784/unknown.png)
-
-> The recipe I've just made can be craft in an EWB in 4x4 and more.
-
-5. Click on "Save" Item : 
-
-![The Save Button](https://cdn.discordapp.com/attachments/491994251341856779/695582229295792178/unknown.png)
-
-6. Type in chat the **folder** and the **recipe name**. For my own example, I'll type : 
-
-> ```/wui ores emerald_from_diamond```
-
-8. Finish ! You recipe is now operational !
-
-9. Test it on the EWB you set up earlier : 
-
-![?](https://media.discordapp.net/attachments/491994251341856779/695584852950515742/unknown.png)
+#### 5. Done! Test your recipe:
+> ![Example done](https://raw.githubusercontent.com/WolfyScript/CustomCrafting-Wiki/master/wiki/custom_recipes/elite_crafting_table/04.png)
