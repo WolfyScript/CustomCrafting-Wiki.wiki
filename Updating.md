@@ -3,8 +3,8 @@ Depending on the version you are updating from you need to do some setup to tran
 
 
 ## Updating from 1.6.5.x
-When updating to 1.6.6.0 you can simply install the update and the plugin will convert the data for you.  
-**[Breaking changes in 1.6.6.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Breaking-Changes-%7C-v1.6.6.0)!**
+When updating to 1.6.6.0 you can simply install the update and the plugin will try to convert the data for you.  
+**Please read! [Breaking changes in 1.6.6.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Breaking-Changes-%7C-v1.6.6.0)!**
 
 ## Updating from 1.6.4.0
 Make sure all your recipes and item configs are up to date. For that run `/recipes save` in-game.  
