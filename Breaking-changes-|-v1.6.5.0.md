@@ -1,4 +1,4 @@
-There were a couple of changes in the latest version that might interfere with the usually easy updating.
+There were a couple of changes in the v1.6.5.0 version that might interfere with the usually easy updating.
 
 If you encounter any problems, have a look at the sections below.
 It should hopefully help you updating, if you still encounter errors or issues please join the discord.
