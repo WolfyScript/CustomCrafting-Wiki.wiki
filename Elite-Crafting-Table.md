@@ -9,23 +9,19 @@ The EliteWorkbench must be created via the ItemCreator.
 
 #### 1. Pick a block from your inventory (Any block item works)  
 
-#### 2. Click on the `Item Creator` option on the MainMenu:  
-> 
+#### 2. Open `Item Creator` and configure the item. [See here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/CustomItems#configure).
 
-#### 3. Place your wanted block in the top middle empty slot:  
-> ![Item Creator GUI](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/item_creator/01.png)
-
-#### 4. Go to the 2nd page, and click on the "Elite Workbench" item:   
+#### 2. Go to the 2nd page, and click on the "Elite Workbench" item:   
 > ![The Button](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/workstations/elite_crafting_table/01.png)
 
-#### 5. Configure the Elite Crafting Table Settings:  
+#### 3. Configure the Elite Crafting Table Settings:  
 > ![EWB Editor](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/workstations/elite_crafting_table/02.png)
 
-#### 6. Save your item by clicking on the `Save Item` button on top and type in the namespaced key: 
+#### 4. Save your item by clicking on the `Save Item` button on top and type in the namespaced key: 
 ``/wui workbenches 4x4size``
 
-#### 7. Get the crafting table
+#### 5. Get the crafting table
 ``/cc give <player> <namespaced_key> [<amount>]``
 
-#### 8. You can now place the new block and make a right-click on it. This GUI should appear (It depends on the size you configured in step 8):  
+#### 6. You can now place the new block and make a right-click on it. This GUI should appear (It depends on the size you configured in step 8):  
 > ![The 4x4 Elite Workbench](https://media.discordapp.net/attachments/491994251341856779/695579690542432347/unknown.png)
