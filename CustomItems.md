@@ -7,18 +7,30 @@ These items are saved to a config file and contain an id, so they can be identif
 - Players can rename or enchant the item and then still use it inside recipes.  
 - You can change the item later on and it'll be updated in all the recipes it's used in.
 - They have extra settings like custom durability and more.
-<br>
 
-### Create & Save
-CustomItems can be created and saved via the ItemCreator (MainMenu bottom left).  
-Once you saved one you can get it via `/cc give <player> <item>`.  
-<br>
 
 ### Usage
-Make sure to only use the items you got via `/cc give` to create the recipe.  
+Make sure to only use the items you got via `/cc give <player> <namespaced_key> [<amount>]` to create the recipe.  
 (The GUI will look for the id and save it accordingly).  
+Then when crafting the recipe you also need to use the item that contains the id and it should all work fine.  
+<br>
 
-Then when crafting the recipe you also need use the item that contains the id and it should all work fine.
+## Configure
+CustomItems can be created and saved via the Item Creator (MainMenu bottom left).  
+
+#### 1. Open ItemCreator
+> ![ItemCreator](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/item_creator/00.png)
+
+#### 2. Place your item into the top middle empty slot.
+> ![ItemCreator](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/item_creator/01.png)
+
+#### 3. Configure the Item
+> There are many options you can choose on top of the Item Creator. 
+
+#### 4. Save your item by clicking on the `Save Item` button on top and type in the namespaced key:  
+``/wui <namespace> <key>``  
+<br>
+
 
 ## Features
 
