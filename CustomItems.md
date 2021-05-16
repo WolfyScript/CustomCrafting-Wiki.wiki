@@ -25,7 +25,8 @@ CustomItems can be created and saved via the Item Creator (MainMenu bottom left)
 > ![ItemCreator](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/item_creator/01.png)
 
 #### 3. Configure the Item
-> There are many options you can choose on top of the Item Creator. 
+> There are many options you can choose on top of the Item Creator.  
+> See Features below (More info coming soon)
 
 #### 4. Save your item by clicking on the `Save Item` button on top and type in the namespaced key:  
 ``/wui <namespace> <key>``  
