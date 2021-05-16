@@ -19,7 +19,9 @@
 
 ### Special Workstations
 - [Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)  
-- [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table)
+- [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table)  
+
+### [Custom Items](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/CustomItems)
 
 ### GUIs
 - [Recipe List](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-List)  
