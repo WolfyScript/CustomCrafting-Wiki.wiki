@@ -9,8 +9,8 @@ It also prevents misconceptions about the custom Workstations available in Custo
 * [**Recipe Book**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Recipe-Book) -- GUI that contains all your custom recipes. It allows your players to view the recipes. Can be accessed via `/recipes`
 
 ### Workstations
-* [**Advanced Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table) -- This crafting table uses the vanilla crafting GUI. It allows you to craft recipes specifically made for it. There is only one crafting table available and you can't create more.
-* [**Elite Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table) -- This crafting table uses a custom crafting GUI. It can have up to a 6x6 crafting grid. There is no default one available and it needs to be created using the ItemCreator.
+* [**Advanced Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table) -- A crafting table using the vanilla crafting GUI and allows you to craft recipes specifically made for it.
+* [**Elite Crafting Table**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Elite-Crafting-Table) -- A crafting table with a custom crafting GUI and up to a 6x6 crafting grid. (No default available! Create one via the ItemCreator).
 
 ### Items
 * [**CustomItem**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/CustomItems) -- These Items are created and saved via the ItemCreator or WolfyUtilities under a unique [NamespacedKey](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Terminology-%26-Features#utils--naming-schemes).  
