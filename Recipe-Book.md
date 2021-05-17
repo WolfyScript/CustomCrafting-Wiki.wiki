@@ -12,26 +12,6 @@ The GUI allows you to create basic categories but doesn't include all features.
 
 For a more detailed configuration, you need to edit the `recipe_book.json`.  
 
-## CustomCrafting v1.6.5.x
-Before you edit it, make sure the **server is stopped** or that you edit a copy of the `recipe_book.json`, that you replace the original file with once you stopped the server.
-
-Each Category consists of:
-- a unique `id`
-- an `icon` (Material)
-- a `name`.
-- a `description` (Optional)
-- a list of `recipes`, that contains all the NamespacedKeys of the recipes. Recipes with similar results will get merged into one entry.
-- `itemCategories` contains the item materials that are allowed depending on the creative categories.
-- `materials` contains the specific item materials that are allowed in that category.
-
-These categories are added into specific sections.
-There are two category sections, `main` and `switch`.
-
-- `main` contains the categories that are displayed in the main menu of the Recipe Book. If only one category is available it will skip the main menu and directly display the category.
-- `switch` contains the categories that are present in every main category as a toggle button on the top middle. Clicking that button switches between these categories.
-
-It is recommended to have a look at the original `recipe_book.json` to see how the default categories are set up.
-
 ## CustomCrafting 1.6.6.0
 
 You can edit the `recipe_book.json` any time and update it in-game using `/cc reload`.
@@ -91,3 +71,25 @@ Filters have similarities to Categories but also have their own settings. As an 
 `materials`: The materials of items allowed. [List of all Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)  
 
 The materials (including creativeModeTabs) will be checked last, so any recipe added won't be allowed if it doesn't contain at least one of the material in it's result!
+<br>
+
+
+## CustomCrafting v1.6.5.x
+Before you edit it, make sure the **server is stopped** or that you edit a copy of the `recipe_book.json`, that you replace the original file with once you stopped the server.
+
+Each Category consists of:
+- a unique `id`
+- an `icon` (Material)
+- a `name`.
+- a `description` (Optional)
+- a list of `recipes`, that contains all the NamespacedKeys of the recipes. Recipes with similar results will get merged into one entry.
+- `itemCategories` contains the item materials that are allowed depending on the creative categories.
+- `materials` contains the specific item materials that are allowed in that category.
+
+These categories are added into specific sections.
+There are two category sections, `main` and `switch`.
+
+- `main` contains the categories that are displayed in the main menu of the Recipe Book. If only one category is available it will skip the main menu and directly display the category.
+- `switch` contains the categories that are present in every main category as a toggle button on the top middle. Clicking that button switches between these categories.
+
+It is recommended to have a look at the original `recipe_book.json` to see how the default categories are set up.
