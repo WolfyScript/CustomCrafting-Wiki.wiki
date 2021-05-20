@@ -1,5 +1,3 @@
-### This doc is for CustomCrafting v1.6.5.10+ only!
-
 ### Extensions can be executed on crafting, smelting, and more recipe types. <br>
 They need to be configured inside the config file of the recipe due to their complexity.
 
