@@ -67,6 +67,7 @@ custom_items:
   update: true            # Use this option if you have saved CustomItems and your players got them in their inventory. Each time a Player joins the server it will try to update the CustomItems.
 
 recipes:
+  brewing: false          # Toggle the Brewing Recipes. They are off by default to prevent possible duplication issues
   lockdown: false         # Used to block any kind of custom recipe. If enabled no one will be able to craft any custom recipe anymore.
   pretty_printing: true   # If the configs like items or recipes should be saved using formatting or just one continuous String.
   disabled_recipes: [ ]   # The vanilla or custom recipes that are blocked from crafting.
