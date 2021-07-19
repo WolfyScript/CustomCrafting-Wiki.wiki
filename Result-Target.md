@@ -2,9 +2,6 @@ With the Target feature, you can target specific ingredients of a recipe and use
 
 Everything works on a modular basis, which means you can select which adapters to use and you can even code and register your own adapters to merge custom nbt, etc.  
 
-#### Right now it's still a work in progress, but stable enough to use the two basic adapters I added:
-- The **EnchantMergeAdapter** takes the enchants from the targeted ingredients and adds them to the result.
-- The **EnchantedBookMergeAdapter** takes the enchants from the target enchanted books and adds them to the result.
 
 ## How to use
 
