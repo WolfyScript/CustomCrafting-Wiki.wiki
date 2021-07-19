@@ -15,7 +15,7 @@
 - [Vanilla & Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Recipe)  
 - [Cooking/Smelting](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Cooking-&-Smelting)  
 - [Anvil](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Anvil)  
-- [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipe)
+- [Elite Crafting Table](https://github.com/WolfyScript/CustomCrafting-issues/wiki/Elite-Crafting-Recipe) 
 
 ### Special Workstations
 - [Advanced Crafting Table](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Advanced-Crafting-Table)  
