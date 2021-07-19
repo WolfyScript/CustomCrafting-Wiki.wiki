@@ -26,4 +26,5 @@ In v1.6.6.0+ the results are no longer saved as arrays but instead as objects in
 For tags, you need to use the format `minecraft:<tag_name>`. See [here](https://minecraft.fandom.com/wiki/Tag#Items) for a list of tag names! You can only use item tags! 
 
 ## Target
-This feature is not yet implemented and is still WIP. It is planned for future updates to manipulate the result depending on the ingredient/s.
+These settings allow you to manipulate the result depending on the ingredient/s. You can target specific Ingredients and merge their NBT together into the resulting item.
+[More info about Result Targets](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Target)
