@@ -95,7 +95,9 @@ Spawn Mobs from MythicMobs on completetion of the craft.
 `offset`: The offset added to the postition.  
 
 
-## Advancement (Coming soon! Available in v2.16.0.0-beta4)
+## Advancement 
+### **(Available since v2.16.0.0-beta4)**  
+Allows you to grant/revoke an advancement or advancement criteria for the included players.
 ```json
 {
     "key" : "customcrafting:advancement",
