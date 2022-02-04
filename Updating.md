@@ -21,5 +21,5 @@ After you started the server and your recipes/items are loaded, follow the instr
 
 ## Updating from 1.6.3.0 or older
 First, make sure you are using at least Minecraft 1.14!  
-It is required to update to **CustomCrafting 1.6.4.0** and **WolfyUtilities 1.6.2.19** first.  
+It is required to update to **[CustomCrafting 1.6.4.0](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-1-15-1-17-free.55883/download?version=362606)** and **[WolfyUtilities 1.6.2.11](https://www.spigotmc.org/resources/wolfyutilities-core-plugin-api-1-15-1-17.64124/download?version=363422)** first.  
 After that, follow the section [Updating from 1.6.4.0](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Updating#updating-from-1640) above to prepare for further updates!
