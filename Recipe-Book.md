@@ -12,8 +12,6 @@ The GUI allows you to create basic categories but doesn't include all features.
 
 For a more detailed configuration, you need to edit the `recipe_book.json`.  
 
-## CustomCrafting 1.6.6.0
-
 You can edit the `recipe_book.json` any time and update it in-game using `/cc reload`.
 
 There are two sections available in the `recipe_book.json`.  
